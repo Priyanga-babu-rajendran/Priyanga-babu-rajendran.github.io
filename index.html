@@ -1140,15 +1140,14 @@
         computing, with a focus on developing practical and research-oriented
         intelligent systems.
         <br><br>
-        My work spans machine learning, deep learning, quantum machine learning,
-        federated learning, cybersecurity, natural language processing, and
-        distributed data analytics. I enjoy working across the complete data
+        My work spans artificial intelligence, machine learning, quantum machine learning,
+        quantum federated learning and cybersecurity with growing interests in Post-Quantum Cryptography and Quantum Key Distribution.
+        I enjoy working across the complete data
         lifecycle — from data preparation and modelling to experimentation,
         evaluation, and visualization.
         <br><br>
-        I am particularly interested in exploring how emerging computational
-        approaches can be combined with classical machine learning to build
-        secure, efficient, and intelligent systems.
+        I am particularly interested in exploring the potential of quantum computing to develop novel computational approaches,
+        solve complex problems, and advance secure, efficient, and intelligent systems.
       </p>
 
       <div class="about-focus">
@@ -1169,11 +1168,13 @@
           </p>
         </div>
 
-        <div class="focus-cell">
-          <h3>Secure & Distributed AI</h3>
-          <p>
-            Federated learning, privacy-preserving approaches,
-            cybersecurity, and distributed big-data analytics.
+         <div class="focus-cell">
+            <h3>Quantum Cryptography & Security</h3>
+            <p>
+              Post-quantum cryptography, quantum key distribution,
+              quantum-safe communication, and cryptographic protocols
+            </p>
+          </div>
           </p>
         </div>
 
@@ -1181,284 +1182,152 @@
 
     </section>
 
+   
     <section id="research">
-      <div class="sec-head"><span class="sec-num">02</span>
+      <div class="sec-head">
+        <span class="sec-num">02</span>
         <h2>Research &amp; projects</h2>
       </div>
-
+    
+      <div class="subsection-title">Research Experience &amp; Selected Projects</div>
+    
+      <!-- APHQFL -->
       <div class="project">
-
         <div class="project-tag">
           Ongoing<br>
           <span class="status">Research</span>
         </div>
-
         <div>
-
-          <h3>
-            Adaptive Personalized Hybrid Quantum-Classical Federated
-            Learning for Privacy-Preserving Intrusion Detection
-          </h3>
-
+          <h3>Adaptive Personalized Hybrid Quantum-Classical Federated Learning for Privacy-Preserving Network Intrusion Detection</h3>
           <ul>
-
-            <li>
-              Developing a personalized hybrid quantum-classical federated
-              learning framework for intrusion detection, combining
-              parameterized quantum models with classical machine learning
-              components in a decentralized training setting.
-            </li>
-
-            <li>
-              Integrating Quantum Neural Networks (QNNs) with Differential
-              Privacy (DP) mechanisms to enable privacy-preserving model
-              training while limiting exposure of sensitive client data.
-            </li>
-
-            <li>
-              Designing an adaptive client-aggregation strategy to account
-              for client-level heterogeneity and improve personalization,
-              robustness, and collaborative model performance across
-              distributed participants.
-            </li>
-
-            <li>
-              Investigating the effectiveness of the proposed framework for
-              network intrusion detection using NSL-KDD, UNSW-NB15, and
-              CIC-IDS2017 datasets.
-            </li>
-
-            <li>
-              Conducting comparative evaluation using classification
-              performance, privacy, robustness, and federated-learning
-              related metrics to assess the proposed hybrid architecture
-              against conventional approaches.
-            </li>
-
+            <li>Developed a personalized hybrid quantum-classical federated learning framework for network intrusion detection under heterogeneous, non-IID client data distributions.</li>
+            <li>Integrated Quantum Neural Networks (QNNs) with Differential Privacy (DP) mechanisms to support privacy-preserving federated model training.</li>
+            <li>Designed a reliability-aware adaptive aggregation strategy to address client-level heterogeneity, robustness, and personalized learning.</li>
+            <li>Evaluated the framework using the NSL-KDD dataset against classical and federated learning baselines.</li>
           </ul>
-
         </div>
-
       </div>
+    
+      <!-- Quantum Kernel Auditing -->
       <div class="project">
-      <div class="project-tag">
-        Ongoing<br>
-        <span class="status">Research</span>
-      </div>
-    
-      <div>
-        <h3>
-          Quantum Kernel-Based Few-Shot Auditing for Real-Time
-          Contextual-Integrity Violation Detection in LLM Agent Outputs
-        </h3>
-    
-        <ul>
-          <li>
-            Developing a quantum kernel-based auditing framework for
-            detecting contextual-integrity violations in LLM agent
-            outputs before responses are delivered to users or external
-            recipients.
-          </li>
-    
-          <li>
-            Formulating contextual-integrity violation detection as a
-            few-shot classification problem using structured scenario
-            features derived from agent context, recipient relationships,
-            sensitive-attribute categories, and semantic representations.
-          </li>
-    
-          <li>
-            Designing quantum feature encodings and quantum kernels using
-            PennyLane/Qiskit, followed by kernel SVM classification for
-            privacy auditing.
-          </li>
-    
-          <li>
-            Comparing quantum kernel methods against classical RBF-SVM,
-            lightweight MLP, and LLM-as-judge baselines across detection
-            accuracy, label efficiency, and inference latency.
-          </li>
-    
-          <li>
-            Evaluating cross-benchmark generalization between CI-Bench
-            and PrivacyLens, while analysing false-positive costs and
-            threshold tuning for practical pre-output deployment.
-          </li>
-        </ul>
-      </div>
-    </div>
-      <div class="project">
-
         <div class="project-tag">
-          Applied<br>
-          Project
+          Ongoing<br>
+          <span class="status">Research</span>
         </div>
-
         <div>
-
-          <h3>
-            SignTalk — Continuous Word-Level Indian Sign Language Recognition
-          </h3>
-
+          <h3>Quantum Kernel-Based Few-Shot Auditing for Contextual-Integrity Violation Detection in LLM Agent Outputs</h3>
           <ul>
-
-            <li>
-              Developed a hybrid AI-based sign language recognition system
-              for real-time, word-level Indian Sign Language gesture
-              recognition and gesture-to-text translation.
-            </li>
-
-            <li>
-              Integrated YOLOv5-based object detection with MediaPipe
-              landmark extraction and an SVM-based classification pipeline
-              to identify and classify sign language gestures from video
-              input.
-            </li>
-
-            <li>
-              Incorporated an NLP-based grammar correction component to
-              transform sequentially recognized signs into more coherent
-              textual output.
-            </li>
-
-            <li>
-              Evaluated the system on a custom dataset containing 82 Indian
-              Sign Language words, achieving approximately 97% recognition
-              accuracy.
-            </li>
-
+            <li>Investigating quantum-kernel-based few-shot anomaly detection for identifying contextual-integrity violations in outputs generated by LLM-based agents.</li>
+            <li>Designing quantum feature encodings and fidelity-based quantum kernels using PennyLane and Qiskit.</li>
+            <li>Implementing kernel Support Vector Machines (SVMs) for privacy auditing and violation detection.</li>
+            <li>Evaluating quantum-kernel approaches against classical kernel and neural methods, considering detection accuracy, inference latency, label efficiency, and cross-benchmark generalization.</li>
           </ul>
-          <div class="links"><a href="https://github.com/Priyanga-babu-rajendran/SignTalk-ISL-Recognition"
-              target="_blank" rel="noopener">View
-              repository ↗</a></div>
         </div>
       </div>
-
+    
+      <!-- QMedSafe -->
       <div class="project">
-
         <div class="project-tag">
-          Applied<br>
-          Project
+          Ongoing<br>
+          <span class="status">Research</span>
         </div>
-
         <div>
-
-          <h3>
-            Distributed Web Log Analytics Using the Hadoop Ecosystem
-          </h3>
-
+          <h3>QMedSafe: Quantum-Enhanced Multimodal Framework Integrating Post-Quantum Cryptography for Secure Counterfeit Medicine Detection</h3>
           <ul>
-
-            <li>
-              Designed and deployed a 3-node distributed Hadoop cluster
-              incorporating HDFS, YARN, MapReduce, and Apache Spark for
-              large-scale processing of NASA web server log data.
-            </li>
-
-            <li>
-              Implemented distributed data-processing and parallel analytics
-              workflows to extract traffic patterns, request statistics,
-              client behaviour, and other operational insights from
-              large-scale web logs.
-            </li>
-
-            <li>
-              Utilized Hadoop's distributed storage and resource-management
-              architecture to support scalable processing across multiple
-              cluster nodes.
-            </li>
-
-            <li>
-              Developed an interactive Streamlit dashboard to visualize
-              processed analytics and present the resulting web-traffic
-              insights in an accessible form.
-            </li>
-
+            <li>Exploring a quantum-enhanced multimodal framework integrating machine learning and post-quantum cryptographic techniques for counterfeit medicine detection.</li>
+            <li>Investigating secure information processing and trustworthy AI approaches for healthcare-oriented authentication applications.</li>
           </ul>
-          <div class="links"><a
-              href="https://github.com/Priyanga-babu-rajendran/Distributed-web-log-analytics-using-hadoop-ecosystem"
-              target="_blank" rel="noopener">View
-              repository ↗</a></div>
         </div>
       </div>
-
+    
+      <!-- Communication-Efficient QFL -->
       <div class="project">
-
         <div class="project-tag">
-          Undergrad<br>
-          Research
+          Ongoing<br>
+          <span class="status">Research</span>
         </div>
-
         <div>
-
-          <h3>
-            X-ray Diffraction Analysis and Cell Parameter Calculation
-            of Reported Silicates
-          </h3>
-
+          <h3>Communication-Efficient Quantum Federated Learning through Adaptive Client Participation and Event-Triggered Aggregation</h3>
           <ul>
-
-            <li>
-              Performed X-ray diffraction (XRD) analysis of reported
-              silicate materials to investigate their crystallographic
-              characteristics and structural properties.
-            </li>
-
-            <li>
-              Applied Bragg's law and standard crystallographic relations
-              to analyse diffraction peaks and determine corresponding
-              interplanar spacings and unit-cell parameters.
-            </li>
-
-            <li>
-              Calculated lattice parameters from experimental diffraction
-              data and examined the resulting crystallographic values
-              against reported reference data.
-            </li>
-
-            <li>
-              Interpreted diffraction patterns and evaluated the agreement
-              between calculated structural parameters and values reported
-              in the literature.
-            </li>
-
+            <li>Investigating communication-efficient quantum federated learning strategies to reduce communication overhead while maintaining model performance and convergence under heterogeneous and non-IID client distributions.</li>
+            <li>Exploring adaptive client participation, event-triggered aggregation, and selective quantum-parameter transmission to minimize unnecessary communication between federated clients and the central server.</li>
+            <li>Studying parameter compression and resource-aware communication strategies to improve bandwidth utilization, training efficiency, and scalability in distributed quantum learning environments.</li>
           </ul>
-
         </div>
-
+      </div>
+    
+      <!-- Applied Projects -->
+      <div class="subsection-title education-title">Applied Projects</div>
+    
+      <div class="project">
+        <div class="project-tag">Applied<br>Project</div>
+        <div>
+          <h3>SignTalk – Continuous Word-Level Indian Sign Language Recognition</h3>
+          <ul>
+            <li>Developed a real-time Indian Sign Language recognition and gesture-to-text pipeline integrating YOLOv5, MediaPipe landmarks, and an SVM classifier.</li>
+            <li>Incorporated NLP-based grammar correction to improve the readability of generated text.</li>
+            <li>Achieved approximately 97% classification accuracy on a custom dataset comprising 82 sign-language words.</li>
+          </ul>
+          <div class="links">
+            <a href="https://github.com/Priyanga-babu-rajendran/SignTalk-ISL-Recognition" target="_blank" rel="noopener">View repository ↗</a>
+          </div>
+        </div>
+      </div>
+    
+      <div class="project">
+        <div class="project-tag">Applied<br>Project</div>
+        <div>
+          <h3>Distributed Web Log Analytics Using the Hadoop Ecosystem</h3>
+          <ul>
+            <li>Deployed a three-node Hadoop cluster using HDFS, YARN, MapReduce, and Apache Spark for distributed analysis of large-scale NASA web server logs.</li>
+            <li>Developed parallel analytics pipelines and a Streamlit dashboard for interactive data visualization.</li>
+          </ul>
+          <div class="links">
+            <a href="https://github.com/Priyanga-babu-rajendran/Distributed-web-log-analytics-using-hadoop-ecosystem" target="_blank" rel="noopener">View repository ↗</a>
+          </div>
+        </div>
+      </div>
+    
+      <div class="project">
+        <div class="project-tag">Undergraduate<br>Research</div>
+        <div>
+          <h3>X-ray Diffraction Analysis and Cell Parameter Calculation of Reported Silicates</h3>
+          <ul>
+            <li>Performed X-ray diffraction (XRD) analysis of reported silicate materials to investigate their crystallographic characteristics and structural properties.</li>
+            <li>Applied Bragg's law and crystallographic relations to determine interplanar spacings and unit-cell parameters.</li>
+            <li>Analysed calculated lattice parameters against reported reference values.</li>
+          </ul>
+        </div>
       </div>
     </section>
-
+    
     <section id="publications">
-
       <div class="sec-head">
         <span class="sec-num">03</span>
-        <h2>Publications</h2>
+        <h2>Manuscripts Under Review</h2>
       </div>
-
+    
       <div class="pub">
-
         <div class="pub-title">
-          Computational Methods for Multilingual Sentiment Analysis
-          in Social Media: A Systematic Review
+          Computational Methods for Multilingual Sentiment Analysis in Social Media: A Systematic Review
         </div>
-
         <div class="pub-meta">
-          A PRISMA-based systematic review examining computational
-          approaches to multilingual sentiment analysis across
-          machine learning, deep learning, and transformer-based
-          architectures, including BERT and XLM-R, with particular
-          emphasis on challenges associated with multilingual and
-          code-mixed social media data.
+          Conducted a PRISMA-guided systematic review of multilingual sentiment analysis across classical machine learning, deep learning, and transformer-based approaches. Compared reported BERT and XLM-R performance and methodological trends in multilingual and code-mixed settings.
         </div>
-
-        <span class="pub-status">
-          Under Review — IEEE Access
-        </span>
-
+        <span class="pub-status">Under Review — IEEE Access</span>
       </div>
-
+    
+      <div class="pub">
+        <div class="pub-title">
+          Adaptive Personalized Hybrid Quantum-Classical Federated Learning for Privacy-Preserving Network Intrusion Detection
+        </div>
+        <div class="pub-meta">
+          Developed a personalized hybrid quantum-classical federated learning framework integrating quantum neural networks, differential privacy, and reliability-aware adaptive aggregation to address privacy, robustness, and client-level personalization in heterogeneous federated environments.
+        </div>
+        <span class="pub-status">Under Review</span>
+      </div>
     </section>
+
 
     <section id="skills">
       <div class="sec-head"><span class="sec-num">04</span>
@@ -1656,7 +1525,7 @@
 
       <ul class="cert-list">
         <li>
-          Deloitte Australia — Data Analytics Job Simulation — Forage
+          The Complete Quantum Computing Course for Beginners — Packt - Coursera
         </li>
 
         <li>
@@ -1670,6 +1539,10 @@
         <li>
           Introduction to Quantum Information — Korea Advanced Institute of
           Science and Technology (KAIST)
+        </li>
+        
+        <li>
+          Deloitte Australia — Data Analytics Job Simulation — Forage
         </li>
 
         <li>
